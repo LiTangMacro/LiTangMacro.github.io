@@ -263,12 +263,14 @@ em { font-style: italic; }
 .subhead:first-of-type { margin-top: 4px; }
 
 .topic {
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
-  margin: 16px 0 6px;
-  color: var(--text-muted);
+  margin: 20px 0 8px;
+  padding: 2px 0 2px 10px;
+  border-left: 3px solid var(--accent);
+  color: var(--accent);
 }
 
 .prose p { color: var(--text); margin: 0 0 14px; max-width: 68ch; }
